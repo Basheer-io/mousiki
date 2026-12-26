@@ -7,7 +7,7 @@ Fast, lean C++17 terminal music player built around a native POSIX TUI with mini
 <div align="center">
 
 ![Language](https://img.shields.io/badge/Language-C%2B%2B17-blue?style=flat&logo=cplusplus)
-![license](https://img.shields.io/badge/license-Apache%202.0-blue?style=flat&logo=github)
+![license](https://img.shields.io/badge/license-Apache%202.0-yellowgreen?style=flat&logo=Apache)
 
 ![Linux](https://img.shields.io/badge/Linux-Tested-success?style=flat&logo=linux)
 ![MacOS](https://img.shields.io/badge/MacOS-Tested-success?style=flat&logo=apple)
@@ -170,3 +170,7 @@ Browse-mode keys are currently hardcoded in `src/app.cpp`; see [docs/KEYBINDINGS
 - **[libcurl](https://curl.se/libcurl/)** & **[zlib](https://zlib.net/)** — native HTTPS/HTTP lyrics fetching & KuGou KRC inflation
 - **[FFmpeg](https://ffmpeg.org/)** (`ffmpeg`/`ffprobe`) — fallback decoding and metadata probing
 - **[yt-dlp](https://github.com/yt-dlp/yt-dlp)** — YouTube search, playlist enumeration, and audio retrieval
+
+## Star History
+
+[![Star History Chart](https://app.repohistory.com/api/svg?repo=Itzender5820/mousiki&type=Timeline&background=0D1117&color=62C3F8)](https://app.repohistory.com/star-history)
